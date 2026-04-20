@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartFemme - Contact</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Sofia&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+  <!-- Barre de navigation -->
+  <header class="header">
+    <div class="logo">
+      <img src="image/38289668.png" alt="Logo smartwoman" />
+    </div>
+    <input type="checkbox" id="menu-toggle" hidden>
+    <label for="menu-toggle" class="menu-icon">&#9776;</label>
+    <nav class="nav">
+      <ul>
+        <li><a href="accueil.html">Accueil</a></li>
+        <li><a href="produits.html">Produits</a></li>
+        <li><a href="details produit.html">Détail Produits</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="actions">
+      <a href="/compte" class="icon" aria-label="Mon compte">
+        <i class="fas fa-user-plus"></i>
+      </a>
+      <a href="/panier" class="icon" aria-label="Panier">
+        <i class="fas fa-shopping-cart"></i>
+      </a>
+    </div>
+  </header>
+
+
+
+
+  <div class="contact-page">
+    <h1>CONTACTEZ-NOUS</h1>
+
+    <p>Nous sommes disponibles du lundi au samedi de 10h à 19h.</p>
+
+    <section>
+      <h2>Par téléphone</h2>
+      <p>Appelez-nous au : <strong>+227 74 74 28 66</strong></p>
+    </section>
+
+    <section>
+      <h2>Par chat</h2>
+      <p>Posez-nous toutes vos questions en cliquant sur le chat en bas à gauche de chaque page</p>
+    </section>
+
+    <section>
+      <h2>Par mail</h2>
+      <p>Écrivez-nous sur l'adresse mail : <a
+          href="mailto:halimatousaadiamahamanelaouali@gmail.com">contact@SmartWomen.com</a></p>
+    </section>
+
+    <!-- Boutons Radio -->
+    <section>
+      <h2>Type de Demande :</h2>
+      <label><input type="radio" name="demande" value="générale"> Question Générale</label><br>
+      <label><input type="radio" name="demande" value="produit"> Support Produit</label><br>
+      <label><input type="radio" name="demande" value="livraison"> Problème de Livraison</label><br>
+      <label><input type="radio" name="demande" value="remboursement"> Demande de Remboursement</label><br><br>
+    </section>
+    <!-- Cases à Cocher -->
+    <section>
+      <h2>Méthode de Contact Préférée :</h2>
+      <label><input type="checkbox" name="contact[]" value="email"> Email</label><br>
+      <label><input type="checkbox" name="contact[]" value="telephone"> Téléphone</label><br>
+      <label><input type="checkbox" name="contact[]" value="sms"> SMS</label><br><br>
+    </section>
+    <!-- Menu Déroulant -->
+    <section>
+      <label>Choisir un Produit ou Service :
+        <select name="produit">
+          <option value="a">Produit A</option>
+          <option value="b">Produit B</option>
+          <option value="c">Produit C</option>
+        </select>
+      </label><br><br>
+    </section>
+    <!-- Curseur de plage -->
+    <section>
+      <label for="satisfaction">
+        Niveau de satisfaction (0 à 10) :
+      </label>
+      <input type="range" id="satisfaction" name="satisfaction" min="0" max="10">
+    </section>
+    <!-- Date -->
+    <section>
+      <label>Date de contact préférée :
+        <input type="date" name="date_contact">
+      </label><br><br>
+    </section>
+    <!-- Heure -->
+    <section>
+      <label>Heure de contact préférée :
+        <input type="time" name="heure_contact">
+      </label><br><br>
+    </section>
+    <!--   Texte -->
+    <section>
+      <label>Message ou commentaires supplémentaires :
+        <textarea name="message" rows="4" cols="40"></textarea>
+      </label><br><br>
+    </section>
+
+    <!-- Boutons d'Envoi et de Réinitialisation -->
+    <button type="submit">Envoyer</button>
+    <button type="reset">Réinitialiser</button>
+
+    <!-- chat et Formulaire -->
+    <div class="floating-chat">
+      <input type="checkbox" id="chat-toggle" hidden>
+      <!-- un bouton invisible qui agit comme un interrupteur (checkbox)-->
+      <label for="chat-toggle" class="chat-button">💬</label> <!--active/désactive la case à cocher cachée-->
+
+      <div class="chat-form">
+        <h3>Envoyer un message</h3>
+        <form>
+          <input type="text" placeholder="Votre nom" required>
+          <input type="email" placeholder="Votre email" required>
+          <textarea placeholder="Votre message..." rows="4" required></textarea>
+          <button type="submit">Envoyer</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+
+
+  <hr />
+  <!-- Pied de page -->
+  <footer>
+    <p>&copy; ALL RIGHTS RESERVED.2025 SmartWomen NIGER Niamey </p>
+  </footer>
+
+</body>
+
+</html>
